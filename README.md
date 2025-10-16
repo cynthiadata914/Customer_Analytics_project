@@ -1,7 +1,5 @@
 # Customer Analysis using RFM Segmentation
 
-
-
 ## Project Overview 
 
 This project focuses on **analyzing retail customer purchasing behavior** using the **RFM (Recency, Frequency, Monetary)** model.  
